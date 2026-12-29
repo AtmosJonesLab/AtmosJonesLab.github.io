@@ -78867,5 +78867,152 @@
     "hum_out": 89,
     "rainfall_mm": 0,
     "solar_rad_avg": 49
+  },
+  {
+    "ts": 1798491600,
+    "temp_out": 45.1,
+    "hum_out": 89,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 27
+  },
+  {
+    "ts": 1798495200,
+    "temp_out": 44.5,
+    "hum_out": 90,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 14
+  },
+  {
+    "ts": 1798498800,
+    "temp_out": 43.4,
+    "hum_out": 89,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798502400,
+    "temp_out": 42.7,
+    "hum_out": 88,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798506000,
+    "temp_out": 42.6,
+    "hum_out": 86,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798509600,
+    "temp_out": 42.7,
+    "hum_out": 86,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798513200,
+    "temp_out": 42.7,
+    "hum_out": 85,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798516800,
+    "temp_out": 42.7,
+    "hum_out": 85,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798520400,
+    "temp_out": 42.4,
+    "hum_out": 83,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798524000,
+    "temp_out": 42.5,
+    "hum_out": 80,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798527600,
+    "temp_out": 42.5,
+    "hum_out": 79,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798531200,
+    "temp_out": 42.3,
+    "hum_out": 78,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798534800,
+    "temp_out": 42.1,
+    "hum_out": 77,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798538400,
+    "temp_out": 41.6,
+    "hum_out": 77,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798542000,
+    "temp_out": 41.2,
+    "hum_out": 79,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798545600,
+    "temp_out": 40.3,
+    "hum_out": 81,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 0
+  },
+  {
+    "ts": 1798549200,
+    "temp_out": 39.9,
+    "hum_out": 80,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 7
+  },
+  {
+    "ts": 1798552800,
+    "temp_out": 40.6,
+    "hum_out": 78,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 25
+  },
+  {
+    "ts": 1798556400,
+    "temp_out": 43.3,
+    "hum_out": 72,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 231
+  },
+  {
+    "ts": 1798560000,
+    "temp_out": 45.7,
+    "hum_out": 69,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 374
+  },
+  {
+    "ts": 1798563600,
+    "temp_out": 47.6,
+    "hum_out": 67,
+    "rainfall_mm": 0,
+    "solar_rad_avg": 433
   }
 ]
